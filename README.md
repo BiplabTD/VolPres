@@ -1,5 +1,7 @@
 This script for Autodesk Maya automates the creation of a "slider" mechanism to help preserve volume in a character's joints during bending, such as at the elbows and knees. It provides a user-friendly interface to generate a corrective joint rig that counteracts the collapsing "bow-tie" or "candy-wrapper" effect often seen in standard skinning.
+
 **The Problem**
+
 When a joint with a simple skin bind bends, the surrounding mesh loses volume. This script creates a set of corrective joints that slide along the bone to push the geometry out, maintaining a more realistic and fleshy appearance.
 How It Works
 The tool constructs a node-based "slider" system for each corrective joint chain. This system mathematically calculates the intersection point of a plane and a line, allowing a group to slide along a bone's primary axis. This movement is driven by the rotation of the main bending joint. The result is a smooth and automatic volume preservation effect.
