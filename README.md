@@ -1,3 +1,5 @@
+**VolPres**
+
 This script for Autodesk Maya automates the creation of a "slider" mechanism to help preserve volume in a character's joints during bending, such as at the elbows and knees. It provides a user-friendly interface to generate a corrective joint rig that counteracts the collapsing "bow-tie" or "candy-wrapper" effect often seen in standard skinning.
 
 **The Problem**
