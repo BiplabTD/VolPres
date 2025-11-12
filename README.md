@@ -36,13 +36,7 @@ The process is broken down into two main steps via the UI:
 
 Then run the following script into the Maya Script Editor:
 
-**from importlib import reload**
-
 **import VolPres**
-
-
-
-**reload(VolPresv)**
 
 **VolPresv.VolumePreserveUI()**
 
