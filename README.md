@@ -24,7 +24,7 @@ A Maya script to automatically create corrective "slider" joints that fix the co
 
 4.  **Position Guides:**
     *   Click the **`1. Create Placement Guides`** button.
-    *   Move the generated guide groups (e.g., `..._guide_GRP`) to position the corrective rig. **Do not move the individual locators inside them.**
+    *   Move the **locators** (e.g., `..._LOC`) to position the corrective rig.
 
 5.  **Build & Skin:**
     *   Click the **`2. Build & Finalize Rig`** button.
